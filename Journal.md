@@ -6,3 +6,5 @@ There is an issue that I need to manually change the "#define LANGUAGE_VERSION 1
 I included a -l./src for the gcc command. Now I find it doesn't work with it, and doesn't need it. 
 
 I have manually generated python files. Although I feel it should automatically do it. I wanted to try to mimic https://github.com/WhatsApp/tree-sitter-erlang/tree/main but I didn't know how to use the python files so I just fell back to the files which I had working. 
+
+I also have updated the sample to output the tree with the text. 
